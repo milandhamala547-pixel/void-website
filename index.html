@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>VOID — Minimal Wear</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:#f5f4f2;
+color:#111;
+overflow-x:hidden;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:25px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(245,244,242,.95);
+backdrop-filter:blur(12px);
+z-index:1000;
+}
+
+.logo{
+font-size:1.5rem;
+font-weight:700;
+letter-spacing:12px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:35px;
+}
+
+nav a{
+text-decoration:none;
+color:#111;
+font-weight:500;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:80px;
+padding:120px 8%;
+background:linear-gradient(135deg,#f5f4f2,#ece8e3);
+}
+
+.hero-text{
+max-width:500px;
+}
+
+.hero-text h1{
+font-size:7rem;
+letter-spacing:18px;
+line-height:1;
+}
+
+.hero-text p{
+margin-top:20px;
+font-size:1.2rem;
+line-height:1.8;
+color:#666;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 40px;
+background:#111;
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+}
+
+.hero-image img{
+width:500px;
+max-width:100%;
+}
+
+.section{
+padding:100px 8%;
+}
+
+.section-title{
+text-align:center;
+font-size:2.5rem;
+margin-bottom:50px;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.product-card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.product-card:hover{
+transform:translateY(-8px);
+}
+
+.product-card img{
+width:100%;
+display:block;
+}
+
+.product-card h3{
+padding:20px 20px 5px;
+font-size:1.1rem;
+}
+
+.product-card p{
+padding:0 20px 20px;
+color:#666;
+font-weight:600;
+}
+
+.about{
+max-width:800px;
+margin:auto;
+text-align:center;
+line-height:2;
+color:#666;
+font-size:1.05rem;
+}
+
+.newsletter{
+padding:100px 20px;
+background:white;
+text-align:center;
+}
+
+.newsletter h2{
+font-size:2rem;
+margin-bottom:15px;
+}
+
+.newsletter p{
+color:#777;
+margin-bottom:25px;
+}
+
+.newsletter input{
+padding:15px;
+width:320px;
+max-width:90%;
+border:1px solid #ddd;
+outline:none;
+}
+
+.newsletter button{
+padding:15px 25px;
+background:#111;
+color:white;
+border:none;
+cursor:pointer;
+margin-left:10px;
+}
+
+footer{
+padding:50px;
+text-align:center;
+border-top:1px solid #ddd;
+color:#777;
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-text h1{
+font-size:4rem;
+}
+
+.hero-image img{
+width:320px;
+}
+
+.newsletter button{
+display:block;
+margin:15px auto 0;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+
+<div class="logo">VOID</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#collection">Collection</a></li>
+<li><a href="#about">About</a></li>
+</ul>
+
+</nav>
+
+<section class="hero" id="home">
+
+<div class="hero-text">
+<h1>VOID</h1>
+
+<p>
+Designed to disappear.<br>
+Built to remain.
+</p>
+
+<a href="#collection" class="btn">
+SHOP COLLECTION
+</a>
+</div>
+
+<div class="hero-image">
+<img src="images/white-tee.jpeg" alt="VOID White Tee">
+</div>
+
+</section>
+
+<section class="section" id="collection">
+
+<h2 class="section-title">
+Featured Collection
+</h2>
+
+<div class="products">
+
+<div class="product-card">
+<img src="images/white-tee.jpeg" alt="White Tee">
+<h3>White Essential Tee</h3>
+<p>$39</p>
+</div>
+
+<div class="product-card">
+<img src="images/black-tee.jpeg" alt="Black Tee">
+<h3>Black Essential Tee</h3>
+<p>$39</p>
+</div>
+
+<div class="product-card">
+<img src="images/grey-tee.jpeg" alt="Grey Tee">
+<h3>Grey Essential Tee</h3>
+<p>$39</p>
+</div>
+
+<div class="product-card">
+<img src="images/beige-tee.jpeg" alt="Beige Tee">
+<h3>Beige Essential Tee</h3>
+<p>$39</p>
+</div>
+
+<div class="product-card">
+<img src="images/brown-tee.jpeg" alt="Brown Tee">
+<h3>Brown Essential Tee</h3>
+<p>$39</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="about">
+
+<h2 class="section-title">
+About VOID
+</h2>
+
+<p class="about">
+VOID creates timeless essentials focused on simplicity,
+quality, comfort and longevity.
+
+Every piece is designed with clean silhouettes,
+premium fabrics and understated details.
+
+No noise. No distractions.
+Just clothing built to remain.
+</p>
+
+</section>
+
+<section class="newsletter">
+
+<h2>Join VOID</h2>
+
+<p>Receive updates on future drops and exclusive releases.</p>
+
+<input type="email" placeholder="Enter your email">
+<button>Subscribe</button>
+
+</section>
+
+<footer>
+
+<p>Instagram • Contact • Shipping • Returns</p>
+
+<br>
+
+<p>© 2026 VOID — Minimal Wear</p>
+
+</footer>
+
+</body>
+</html>
